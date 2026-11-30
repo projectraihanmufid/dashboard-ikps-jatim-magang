@@ -1,0 +1,28 @@
+<div class="atlas" data-zoom="main">
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Dimensi tampilan peta">
+      <button type="button" data-view="2d" aria-pressed="true">2D</button>
+      <button type="button" data-view="3d" aria-pressed="false">3D</button>
+    </div>
+    <div class="seg" role="group" aria-label="Gaya pewarnaan peta">
+      <button type="button" data-mode="kelas" aria-pressed="true">Kelas</button>
+      <button type="button" data-mode="gradasi" aria-pressed="false">Gradasi</button>
+      <button type="button" data-mode="heat" aria-pressed="false">Heatmap</button>
+    </div>
+    <span class="grow"></span>
+    <button type="button" class="ghost zoom"></button>
+  </div>
+  <div class="stage">
+    <canvas tabindex="0" role="img" aria-label="Peta kabupaten dan kota Jawa Timur. Gunakan daftar daerah di bawah untuk navigasi papan ketik."></canvas>
+    <div class="tooltip" role="status" hidden></div>
+    <div class="tools3d" hidden>
+      <button type="button" data-rot="-1" aria-label="Putar ke kiri" title="Putar ke kiri">&#8634;</button>
+      <button type="button" data-rot="1" aria-label="Putar ke kanan" title="Putar ke kanan">&#8635;</button>
+      <button type="button" data-rot="0" class="txt" title="Kembalikan sudut awal">Atur ulang</button>
+    </div>
+    <div class="hint" hidden>Seret untuk memutar &middot; klik daerah untuk fokus</div>
+  </div>
+  <div class="legend-title"></div>
+  <div class="legend"></div>
+  <details class="kbd"><summary>Pilih daerah dengan papan ketik</summary><ul class="sr-list"></ul></details>
+</div>
